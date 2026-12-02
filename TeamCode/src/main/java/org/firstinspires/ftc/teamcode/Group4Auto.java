@@ -14,7 +14,7 @@ public class Group4Auto extends LinearOpMode
     DcMotor backLeftDrive;
     DcMotor backRightDrive;
 
-    static final double COUNTS_PER_MOTOR_REV = 28;
+    static final double COUNTS_PER_MOTOR_REV = 560;
     static final double WHEEL_DIAMETER_INCHES = 2.95;
     static final double COUNTS_PER_INCH = COUNTS_PER_MOTOR_REV / (WHEEL_DIAMETER_INCHES * Math.PI);
 
@@ -40,7 +40,7 @@ public class Group4Auto extends LinearOpMode
         waitForStart();
 
         if (opModeIsActive()) {
-            driveStraight(0.5, 0.0);
+            driveStraight(0.5, 24.0);
     }
 }
     public void driveStraight(double speed, double inches) {
